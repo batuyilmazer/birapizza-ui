@@ -4,7 +4,7 @@
 
 ![Five screens of the app: sign-up, map, venue, profile and streak](hero.png)
 
-Built with **React Native 0.83**, **Expo 55** and **TypeScript**. Animations run on **Reanimated 4**, **Gesture Handler** and **React Native Skia**; the map is **MapLibre**.
+Designed in **Figma** by Batu Yılmazer. Built with **React Native 0.83**, **Expo 55** and **TypeScript**. Animations run on **Reanimated 4**, **Gesture Handler** and **React Native Skia**; the map is **MapLibre**.
 
 ## Animations
 
